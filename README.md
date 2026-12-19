@@ -1,4 +1,4 @@
-# Cast
+# Cratis Cast
 
 Cratis Cast is a profile-site generator and directory for Cratis developers to share career histories and public GitHub work.
 
